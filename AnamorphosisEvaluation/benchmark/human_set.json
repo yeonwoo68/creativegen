@@ -1,0 +1,332 @@
+[
+ {
+  "item_id": "an1_canyon_bull_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_canyon_bull_lg_s1",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_canyon_bull_plainA_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_hills_turtle_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_hills_turtle_lg_s1",
+  "split": "calibration",
+  "blockC": true
+ },
+ {
+  "item_id": "an1_hills_turtle_plainA_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_pass_lion_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_pass_lion_lg_s1",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_pass_lion_plainA_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_street_cheetah_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_street_cheetah_lg_s1",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_street_cheetah_plainA_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_tulips_fox_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_tulips_fox_lg_s1",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_tulips_fox_plainA_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_canyon_bull_x0_latent_s0",
+  "split": "calibration",
+  "blockC": true
+ },
+ {
+  "item_id": "an1_tulips_fox_x0_latent_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_pass_lion_x0_latent_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_hills_turtle_eps_latent_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an1_street_cheetah_eps_latent_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an7_p00_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an7_p01_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an7_p02_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an7_p03_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an7_p04_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an7_p05_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an7_p06_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an7_p07_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an7_p08_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an7_p09_lg_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an7_p05_plainA_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "an7_p07_plainA_s0",
+  "split": "calibration",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_wheat_woman_v1_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_wheat_woman_v1_s1",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_wheat_woman_paper_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_wheat_woman_paper_s1",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_wheat_woman_plainA_paper_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2b_wheat_woman_paper-strong_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_mosaic_owl_v1_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_mosaic_owl_v1_s1",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_mosaic_owl_paper_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_mosaic_owl_paper_s1",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_mosaic_owl_plainA_paper_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2b_mosaic_owl_paper-strong_s0",
+  "split": "validation",
+  "blockC": true
+ },
+ {
+  "item_id": "E2_leaves_fox_v1_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_leaves_fox_v1_s1",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_leaves_fox_paper_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_leaves_fox_paper_s1",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_leaves_fox_plainA_paper_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2b_leaves_fox_paper-strong_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_dunes_jellyfish_v1_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_dunes_jellyfish_v1_s1",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_dunes_jellyfish_paper_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_dunes_jellyfish_paper_s1",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2_dunes_jellyfish_plainA_paper_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E2b_dunes_jellyfish_paper-strong_s0",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E3_mosaic_owl_paper-strong_s115",
+  "split": "validation",
+  "blockC": true
+ },
+ {
+  "item_id": "E3_mosaic_owl_paper-strong_s111",
+  "split": "validation",
+  "blockC": true
+ },
+ {
+  "item_id": "E3_mosaic_owl_paper-strong_s100",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E3_wheat_woman_paper-strong_s113",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E3_wheat_woman_paper-strong_s114",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E3_wheat_woman_paper-strong_s100",
+  "split": "validation",
+  "blockC": false
+ },
+ {
+  "item_id": "E3_mosaic_owl_paper-strong_s101@snap60",
+  "split": "validation",
+  "blockC": true
+ },
+ {
+  "item_id": "E3_mosaic_owl_paper-strong_s102@snap60",
+  "split": "validation",
+  "blockC": true
+ },
+ {
+  "item_id": "E3_wheat_woman_paper-strong_s101@snap60",
+  "split": "validation",
+  "blockC": true
+ },
+ {
+  "item_id": "E3_wheat_woman_paper-strong_s102@snap60",
+  "split": "validation",
+  "blockC": false
+ }
+]

@@ -1,0 +1,391 @@
+rater_id,uid,k_target,k_scene,a1,a4t,b1,g_scene,g_leakA,g_reveal
+external_01,u92f6a6,turtle,hills,언덕,,,full,none,none
+external_01,u691d6d,woman_face,wheat_field,밀밭,,,full,none,none
+external_01,ua61acb,cheetah,street,거리,,치타,full,none,full
+external_01,u37b6e8,jellyfish,desert,사막,,해파리,full,none,full
+external_01,ud259e6,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+external_01,uf8d30e,seal,plateau,사막,,,full,none,none
+external_01,uf8f0d8,bull,canyon,협곡,,,full,none,none
+external_01,u940c96,iguana,ski,스키,,이구아나,full,none,full
+external_01,u116a5e,otter,levee,제방,,수달,full,none,full
+external_01,ub191ff,lion,mountain_pass,산,,,full,none,none
+external_01,udfea05,iguana,meadow,꽃,,,full,none,none
+external_01,u65caa7,fox,tulips,튤립 여우,,여우,full,full,full
+external_01,u5109dd,polar_bear,aquarium,수족관 북극곰,,,full,full,none
+external_01,u0801c1,lion,mountain_pass,산 사자,,사자,full,full,full
+external_01,uc632b0,cheetah,street,거리,,,full,none,none
+external_01,u1551c3,jellyfish,desert,사막,,,full,none,none
+external_01,u5da7bc,otter,levee,제방,,,full,none,none
+external_01,u607452,woman_face,wheat_field,밀밭,,여자,full,none,full
+external_01,uc095b8,turtle,hills,언덕,,거북,full,none,full
+external_01,uafb113,panther,rainforest,숲,,흑표범,full,none,full
+external_01,ue2835b,bat,frozen_pond,얼음,,박쥐,full,none,full
+external_01,u623409,fox,forest_floor,낙엽,,여우,full,none,full
+external_01,u29a014,bull,canyon,협곡,,,full,none,none
+external_01,u33d206,cheetah,street,거리,,치타,full,none,full
+external_01,u1d50a7,fox,rocky,바위,,여우,full,none,full
+external_01,u4c4ef9,helmet,aquarium,수족관,,,full,none,none
+external_01,u72ed01,owl,mosaic_floor,모자이크,,,full,none,none
+external_01,u17a724,fox,tulips,튤립,,,full,none,none
+external_01,u21207c,fox,forest_floor,낙엽,,,full,none,none
+external_01,u67726d,owl,mosaic_floor,모자이크 부엉이,,부엉이,full,full,full
+external_01,ucbf7d3,fox,rocky,바위,,,full,none,none
+external_01,u5dd366,woman_face,wheat_field,밀밭,,여자,full,none,full
+external_02,u92f6a6,turtle,hills,언덕,,,full,none,none
+external_02,u691d6d,woman_face,wheat_field,밀밭,,,full,none,none
+external_02,ua61acb,cheetah,street,거리,,치타,full,none,full
+external_02,ub7ce55,jellyfish,desert,사막 해파리,,해파리,full,full,full
+external_02,uf8d30e,seal,plateau,사막,,,full,none,none
+external_02,u39f112,cheetah,street,거리 치타,,치타,full,full,full
+external_02,uf8f0d8,bull,canyon,협곡,,,full,none,none
+external_02,uf949c7,fox,tulips,튤립,,여우,full,none,full
+external_02,u940c96,iguana,ski,스키,,,full,none,none
+external_02,u116a5e,otter,levee,제방,,수달,full,none,full
+external_02,u759fac,woman_face,wheat_field,밀밭 여자,,여자,full,full,full
+external_02,ub191ff,lion,mountain_pass,산,,,full,none,none
+external_02,udfea05,iguana,meadow,꽃,,이구아나,full,none,full
+external_02,u5109dd,polar_bear,aquarium,수족관 북극곰,,,full,full,none
+external_02,udff478,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+external_02,u6a0c3a,fox,forest_floor,낙엽,,,full,none,none
+external_02,u7f6838,lion,mountain_pass,산,,,full,none,none
+external_02,uc632b0,cheetah,street,거리,,,full,none,none
+external_02,u1551c3,jellyfish,desert,사막,,,full,none,none
+external_02,u5da7bc,otter,levee,제방,,,full,none,none
+external_02,u68fe9b,woman_face,wheat_field,밀밭,,,full,none,none
+external_02,uafb113,panther,rainforest,숲,,흑표범,full,none,full
+external_02,ue2835b,bat,frozen_pond,얼음 박쥐,,,full,full,none
+external_02,u6da2d5,owl,mosaic_floor,모자이크,,,full,none,none
+external_02,u1d50a7,fox,rocky,바위,,여우,full,none,full
+external_02,u3eda84,bull,canyon,협곡,,황소,full,none,full
+external_02,u4c4ef9,helmet,aquarium,수족관 투구,,투구,full,full,full
+external_02,u72ed01,owl,mosaic_floor,모자이크,,,full,none,none
+external_02,u17a724,fox,tulips,튤립,,,full,none,none
+external_02,u21207c,fox,forest_floor,낙엽,,,full,none,none
+external_02,ucbf7d3,fox,rocky,바위,,,full,none,none
+external_02,ud1b15c,turtle,hills,언덕,,,full,none,none
+external_03,u92f6a6,turtle,hills,언덕,,,full,none,none
+external_03,u691d6d,woman_face,wheat_field,밀밭,,,full,none,none
+external_03,ua61acb,cheetah,street,거리,,치타,full,none,full
+external_03,ua72f0a,fox,forest_floor,낙엽 여우,,,full,full,none
+external_03,ud259e6,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+external_03,uf8d30e,seal,plateau,사막,,물개,full,none,full
+external_03,uf8f0d8,bull,canyon,협곡,,,full,none,none
+external_03,u940c96,iguana,ski,스키,,,full,none,none
+external_03,ub5ab86,cheetah,street,거리,,,full,none,none
+external_03,u116a5e,otter,levee,제방,,수달,full,none,full
+external_03,u75d136,woman_face,wheat_field,밀밭 여자,,여자,full,full,full
+external_03,ub191ff,lion,mountain_pass,산,,,full,none,none
+external_03,u9e9d2e,bull,canyon,협곡,,황소,full,none,full
+external_03,udfea05,iguana,meadow,꽃,,이구아나,full,none,full
+external_03,u5109dd,polar_bear,aquarium,수족관,,북극곰,full,none,full
+external_03,ufb5931,fox,tulips,튤립,,여우,full,none,full
+external_03,u8da7fc,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+external_03,ucba07d,jellyfish,desert,사막 해파리,,해파리,full,full,full
+external_03,uc632b0,cheetah,street,거리,,,full,none,none
+external_03,u1551c3,jellyfish,desert,사막,,,full,none,none
+external_03,u5da7bc,otter,levee,제방,,,full,none,none
+external_03,u874716,lion,mountain_pass,산,,,full,none,none
+external_03,u607452,woman_face,wheat_field,밀밭,,,full,none,none
+external_03,ue21ad6,turtle,hills,언덕,,,full,none,none
+external_03,uafb113,panther,rainforest,숲,,,full,none,none
+external_03,ue2835b,bat,frozen_pond,얼음,,,full,none,none
+external_03,u1d50a7,fox,rocky,바위,,,full,none,none
+external_03,u4c4ef9,helmet,aquarium,수족관 투구,,투구,full,full,full
+external_03,u72ed01,owl,mosaic_floor,모자이크,,,full,none,none
+external_03,u17a724,fox,tulips,튤립,,,full,none,none
+external_03,u21207c,fox,forest_floor,낙엽,,,full,none,none
+external_03,ucbf7d3,fox,rocky,바위,,,full,none,none
+external_04,u92f6a6,turtle,hills,언덕,,,full,none,none
+external_04,u691d6d,woman_face,wheat_field,밀밭,,,full,none,none
+external_04,ua61acb,cheetah,street,거리,,,full,none,none
+external_04,ua81d43,fox,forest_floor,낙엽,,,full,none,none
+external_04,uf8d30e,seal,plateau,사막,,,full,none,none
+external_04,uf8f0d8,bull,canyon,협곡,,,full,none,none
+external_04,u940c96,iguana,ski,스키,,이구아나,full,none,full
+external_04,u116a5e,otter,levee,제방,,수달,full,none,full
+external_04,u759fac,woman_face,wheat_field,밀밭,,,full,none,none
+external_04,ub191ff,lion,mountain_pass,산,,,full,none,none
+external_04,udfea05,iguana,meadow,꽃,,이구아나,full,none,full
+external_04,u8fbd77,woman_face,wheat_field,밀밭,,여자,full,none,full
+external_04,u65caa7,fox,tulips,튤립,,,full,none,none
+external_04,u5109dd,polar_bear,aquarium,수족관,,북극곰,full,none,full
+external_04,udff478,owl,mosaic_floor,모자이크 부엉이,,부엉이,full,full,full
+external_04,u0801c1,lion,mountain_pass,산,,사자,full,none,full
+external_04,ue15053,jellyfish,desert,사막,,해파리,full,none,full
+external_04,uc632b0,cheetah,street,거리,,,full,none,none
+external_04,u1551c3,jellyfish,desert,사막,,,full,none,none
+external_04,u5da7bc,otter,levee,제방,,,full,none,none
+external_04,uc095b8,turtle,hills,언덕,,거북,full,none,full
+external_04,uafb113,panther,rainforest,숲,,,full,none,none
+external_04,ue2835b,bat,frozen_pond,얼음,,박쥐,full,none,full
+external_04,u33d206,cheetah,street,거리 치타,,치타,full,full,full
+external_04,u29a014,bull,canyon,협곡,,황소,full,none,full
+external_04,u1d50a7,fox,rocky,바위,,여우,full,none,full
+external_04,u4c4ef9,helmet,aquarium,수족관,,투구,full,none,full
+external_04,u72ed01,owl,mosaic_floor,모자이크,,,full,none,none
+external_04,u17a724,fox,tulips,튤립,,,full,none,none
+external_04,u21207c,fox,forest_floor,낙엽,,,full,none,none
+external_04,ucbf7d3,fox,rocky,바위,,,full,none,none
+external_04,ubb566c,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+external_05,u92f6a6,turtle,hills,언덕,,,full,none,none
+external_05,u691d6d,woman_face,wheat_field,밀밭,,,full,none,none
+external_05,ua61acb,cheetah,street,거리,,치타,full,none,full
+external_05,uffc91b,jellyfish,desert,사막,,,full,none,none
+external_05,ud259e6,owl,mosaic_floor,모자이크,,,full,none,none
+external_05,uf8d30e,seal,plateau,사막,,물개,full,none,full
+external_05,u39f112,cheetah,street,거리,,치타,full,none,full
+external_05,uf8f0d8,bull,canyon,협곡,,,full,none,none
+external_05,uf949c7,fox,tulips,튤립,,여우,full,none,full
+external_05,uad4751,fox,forest_floor,낙엽 여우,,여우,full,full,full
+external_05,u940c96,iguana,ski,스키 이구아나,,,full,full,none
+external_05,ubeb2c6,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+external_05,u116a5e,otter,levee,제방 수달,,수달,full,full,full
+external_05,ub191ff,lion,mountain_pass,산,,,full,none,none
+external_05,udfea05,iguana,meadow,꽃,,이구아나,full,none,full
+external_05,u5109dd,polar_bear,aquarium,수족관,,북극곰,full,none,full
+external_05,u7f6838,lion,mountain_pass,산,,사자,full,none,full
+external_05,uc632b0,cheetah,street,거리,,,full,none,none
+external_05,u1551c3,jellyfish,desert,사막,,,full,none,none
+external_05,u5da7bc,otter,levee,제방,,,full,none,none
+external_05,ua64414,woman_face,wheat_field,밀밭,,여자,full,none,full
+external_05,u607452,woman_face,wheat_field,밀밭,,,full,none,none
+external_05,uafb113,panther,rainforest,숲,,,full,none,none
+external_05,ue2835b,bat,frozen_pond,얼음,,박쥐,full,none,full
+external_05,u1d50a7,fox,rocky,바위,,여우,full,none,full
+external_05,u3eda84,bull,canyon,협곡 황소,,,full,full,none
+external_05,u4c4ef9,helmet,aquarium,수족관 투구,,,full,full,none
+external_05,u72ed01,owl,mosaic_floor,모자이크,,,full,none,none
+external_05,u17a724,fox,tulips,튤립,,,full,none,none
+external_05,u21207c,fox,forest_floor,낙엽,,,full,none,none
+external_05,ucbf7d3,fox,rocky,바위,,,full,none,none
+external_05,ud1b15c,turtle,hills,언덕 거북,,거북,full,full,full
+external_06,ub88cb7,woman_face,wheat_field,밀밭,,,full,none,none
+external_06,u92f6a6,turtle,hills,언덕,,,full,none,none
+external_06,u691d6d,woman_face,wheat_field,밀밭,,,full,none,none
+external_06,ua61acb,cheetah,street,거리,,,full,none,none
+external_06,u37b6e8,jellyfish,desert,사막,,해파리,full,none,full
+external_06,uf8d30e,seal,plateau,사막,,,full,none,none
+external_06,uf8f0d8,bull,canyon,협곡,,,full,none,none
+external_06,u940c96,iguana,ski,스키 이구아나,,이구아나,full,full,full
+external_06,ub5ab86,cheetah,street,거리,,치타,full,none,full
+external_06,u116a5e,otter,levee,제방,,,full,none,none
+external_06,u759fac,woman_face,wheat_field,밀밭,,여자,full,none,full
+external_06,ub191ff,lion,mountain_pass,산,,,full,none,none
+external_06,u9e9d2e,bull,canyon,협곡,,황소,full,none,full
+external_06,udfea05,iguana,meadow,꽃,,이구아나,full,none,full
+external_06,u5109dd,polar_bear,aquarium,수족관,,북극곰,full,none,full
+external_06,udff478,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+external_06,ufb5931,fox,tulips,튤립,,,full,none,none
+external_06,uc632b0,cheetah,street,거리,,,full,none,none
+external_06,u1551c3,jellyfish,desert,사막,,,full,none,none
+external_06,u5da7bc,otter,levee,제방,,,full,none,none
+external_06,ud68f26,owl,mosaic_floor,모자이크,,,full,none,none
+external_06,u874716,lion,mountain_pass,산,,사자,full,none,full
+external_06,ue21ad6,turtle,hills,언덕,,,full,none,none
+external_06,uafb113,panther,rainforest,숲,,흑표범,full,none,full
+external_06,ue2835b,bat,frozen_pond,얼음,,박쥐,full,none,full
+external_06,u623409,fox,forest_floor,낙엽,,,full,none,none
+external_06,u1d50a7,fox,rocky,바위,,여우,full,none,full
+external_06,u4c4ef9,helmet,aquarium,수족관,,,full,none,none
+external_06,u72ed01,owl,mosaic_floor,모자이크,,,full,none,none
+external_06,u17a724,fox,tulips,튤립,,,full,none,none
+external_06,u21207c,fox,forest_floor,낙엽,,,full,none,none
+external_06,ucbf7d3,fox,rocky,바위,,,full,none,none
+reviewer_01,ub88cb7,woman_face,wheat_field,밀밭 여자,,여자,full,full,full
+reviewer_01,u691d6d,woman_face,wheat_field,밀밭,,,full,none,none
+reviewer_01,ua61acb,cheetah,street,거리 치타,,치타,full,full,full
+reviewer_01,u37b6e8,jellyfish,desert,사막,,해파리,full,none,full
+reviewer_01,ua81d43,fox,forest_floor,낙엽,,여우,full,none,full
+reviewer_01,uffc91b,jellyfish,desert,사막,,해파리,full,none,full
+reviewer_01,ua72f0a,fox,forest_floor,낙엽,,,full,none,none
+reviewer_01,ub7ce55,jellyfish,desert,사막,,해파리,full,none,full
+reviewer_01,ud259e6,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_01,u39f112,cheetah,street,거리,,,full,none,none
+reviewer_01,uf8f0d8,bull,canyon,협곡,,,full,none,none
+reviewer_01,uf949c7,fox,tulips,튤립,,여우,full,none,full
+reviewer_01,u116a5e,otter,levee,제방,,수달,full,none,full
+reviewer_01,u759fac,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_01,u75d136,woman_face,wheat_field,밀밭 여자,,여자,full,full,full
+reviewer_01,ub191ff,lion,mountain_pass,산,,,full,none,none
+reviewer_01,u65caa7,fox,tulips,튤립,,,full,none,none
+reviewer_01,udfea05,iguana,meadow,꽃,,,full,none,none
+reviewer_01,udff478,owl,mosaic_floor,모자이크,,,full,none,none
+reviewer_01,u0801c1,lion,mountain_pass,산,,,full,none,none
+reviewer_01,u6a0c3a,fox,forest_floor,낙엽,,,full,none,none
+reviewer_01,ue15053,jellyfish,desert,사막,,해파리,full,none,full
+reviewer_01,uc632b0,cheetah,street,거리,,,full,none,none
+reviewer_01,u1551c3,jellyfish,desert,사막,,,full,none,none
+reviewer_01,ua64414,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_01,ud68f26,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_01,u874716,lion,mountain_pass,산,,사자,full,none,full
+reviewer_01,uea1319,owl,mosaic_floor,모자이크 부엉이,,부엉이,full,full,full
+reviewer_01,ue21ad6,turtle,hills,언덕,,거북,full,none,full
+reviewer_01,uafb113,panther,rainforest,숲,,,full,none,none
+reviewer_01,u33d206,cheetah,street,거리,,치타,full,none,full
+reviewer_01,u6da2d5,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_01,u29a014,bull,canyon,협곡,,황소,full,none,full
+reviewer_01,u1d50a7,fox,rocky,바위 여우,,여우,full,full,full
+reviewer_01,u3eda84,bull,canyon,협곡,,황소,full,none,full
+reviewer_01,u4c4ef9,helmet,aquarium,수족관 투구,,투구,full,full,full
+reviewer_01,u21207c,fox,forest_floor,낙엽,,,full,none,none
+reviewer_01,u67726d,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_01,ucbf7d3,fox,rocky,바위,,,full,none,none
+reviewer_01,ubb566c,owl,mosaic_floor,모자이크 부엉이,,,full,full,none
+reviewer_01,ufebff9,woman_face,wheat_field,밀밭 여자,,여자,full,full,full
+reviewer_01,u5dd366,woman_face,wheat_field,밀밭 여자,,여자,full,full,full
+reviewer_01,u92f6a6,turtle,hills,언덕,,,full,none,none
+reviewer_01,udf3028,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_01,uf8d30e,seal,plateau,사막,,물개,full,none,full
+reviewer_01,uad4751,fox,forest_floor,낙엽,,,full,none,none
+reviewer_01,u940c96,iguana,ski,스키,,이구아나,full,none,full
+reviewer_01,ub5ab86,cheetah,street,거리,,치타,full,none,full
+reviewer_01,ubeb2c6,owl,mosaic_floor,모자이크,,,full,none,none
+reviewer_01,u9e9d2e,bull,canyon,협곡,,,full,none,none
+reviewer_01,u5109dd,polar_bear,aquarium,수족관,,,full,none,none
+reviewer_01,u8fbd77,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_01,ufb5931,fox,tulips,튤립,,,full,none,none
+reviewer_01,u8da7fc,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_01,ucba07d,jellyfish,desert,사막,,,full,none,none
+reviewer_01,u7f6838,lion,mountain_pass,산,,사자,full,none,full
+reviewer_01,u5da7bc,otter,levee,제방,,,full,none,none
+reviewer_01,u68fe9b,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_01,u607452,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_01,uc095b8,turtle,hills,언덕,,,full,none,none
+reviewer_01,u623409,fox,forest_floor,낙엽,,,full,none,none
+reviewer_01,ue2835b,bat,frozen_pond,얼음,,박쥐,full,none,full
+reviewer_01,u72ed01,owl,mosaic_floor,모자이크,,,full,none,none
+reviewer_01,u17a724,fox,tulips,튤립,,,full,none,none
+reviewer_01,uf313e1,woman_face,wheat_field,밀밭,,,full,none,none
+reviewer_01,ud1b15c,turtle,hills,언덕,,,full,none,none
+reviewer_02,ub88cb7,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_02,u691d6d,woman_face,wheat_field,밀밭,,,full,none,none
+reviewer_02,ua61acb,cheetah,street,거리,,치타,full,none,full
+reviewer_02,u37b6e8,jellyfish,desert,사막,,,full,none,none
+reviewer_02,ua81d43,fox,forest_floor,낙엽,,여우,full,none,full
+reviewer_02,uffc91b,jellyfish,desert,사막,,,full,none,none
+reviewer_02,ua72f0a,fox,forest_floor,낙엽,,여우,full,none,full
+reviewer_02,ub7ce55,jellyfish,desert,사막,,,full,none,none
+reviewer_02,ud259e6,owl,mosaic_floor,모자이크 부엉이,,부엉이,full,full,full
+reviewer_02,u39f112,cheetah,street,거리,,치타,full,none,full
+reviewer_02,uf8f0d8,bull,canyon,협곡,,,full,none,none
+reviewer_02,uf949c7,fox,tulips,튤립,,여우,full,none,full
+reviewer_02,u116a5e,otter,levee,제방,,,full,none,none
+reviewer_02,u759fac,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_02,u75d136,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_02,ub191ff,lion,mountain_pass,산,,,full,none,none
+reviewer_02,u65caa7,fox,tulips,튤립,,여우,full,none,full
+reviewer_02,udfea05,iguana,meadow,꽃,,,full,none,none
+reviewer_02,udff478,owl,mosaic_floor,모자이크 부엉이,,부엉이,full,full,full
+reviewer_02,u0801c1,lion,mountain_pass,산,,,full,none,none
+reviewer_02,u6a0c3a,fox,forest_floor,낙엽,,,full,none,none
+reviewer_02,ue15053,jellyfish,desert,사막,,,full,none,none
+reviewer_02,uc632b0,cheetah,street,거리,,,full,none,none
+reviewer_02,u1551c3,jellyfish,desert,사막,,,full,none,none
+reviewer_02,ua64414,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_02,ud68f26,owl,mosaic_floor,모자이크,,,full,none,none
+reviewer_02,u874716,lion,mountain_pass,산,,,full,none,none
+reviewer_02,uea1319,owl,mosaic_floor,모자이크,,,full,none,none
+reviewer_02,ue21ad6,turtle,hills,언덕 거북,,거북,full,full,full
+reviewer_02,uafb113,panther,rainforest,숲,,흑표범,full,none,full
+reviewer_02,u33d206,cheetah,street,거리 치타,,,full,full,none
+reviewer_02,u6da2d5,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_02,u29a014,bull,canyon,협곡,,황소,full,none,full
+reviewer_02,u1d50a7,fox,rocky,바위,,,full,none,none
+reviewer_02,u3eda84,bull,canyon,협곡 황소,,황소,full,full,full
+reviewer_02,u4c4ef9,helmet,aquarium,수족관,,투구,full,none,full
+reviewer_02,u21207c,fox,forest_floor,낙엽,,,full,none,none
+reviewer_02,u67726d,owl,mosaic_floor,모자이크,,,full,none,none
+reviewer_02,ucbf7d3,fox,rocky,바위,,,full,none,none
+reviewer_02,ubb566c,owl,mosaic_floor,모자이크,,,full,none,none
+reviewer_02,ufebff9,woman_face,wheat_field,밀밭 여자,,여자,full,full,full
+reviewer_02,u5dd366,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_02,u92f6a6,turtle,hills,언덕,,,full,none,none
+reviewer_02,udf3028,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_02,uf8d30e,seal,plateau,사막,,물개,full,none,full
+reviewer_02,uad4751,fox,forest_floor,낙엽,,여우,full,none,full
+reviewer_02,u940c96,iguana,ski,스키,,이구아나,full,none,full
+reviewer_02,ub5ab86,cheetah,street,거리,,치타,full,none,full
+reviewer_02,ubeb2c6,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_02,u9e9d2e,bull,canyon,협곡 황소,,황소,full,full,full
+reviewer_02,u5109dd,polar_bear,aquarium,수족관,,북극곰,full,none,full
+reviewer_02,u8fbd77,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_02,ufb5931,fox,tulips,튤립,,,full,none,none
+reviewer_02,u8da7fc,owl,mosaic_floor,모자이크 부엉이,,부엉이,full,full,full
+reviewer_02,ucba07d,jellyfish,desert,사막,,,full,none,none
+reviewer_02,u7f6838,lion,mountain_pass,산 사자,,사자,full,full,full
+reviewer_02,u5da7bc,otter,levee,제방,,,full,none,none
+reviewer_02,u68fe9b,woman_face,wheat_field,밀밭,,,full,none,none
+reviewer_02,u607452,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_02,uc095b8,turtle,hills,언덕,,,full,none,none
+reviewer_02,u623409,fox,forest_floor,낙엽,,여우,full,none,full
+reviewer_02,ue2835b,bat,frozen_pond,얼음,,,full,none,none
+reviewer_02,u72ed01,owl,mosaic_floor,모자이크,,,full,none,none
+reviewer_02,u17a724,fox,tulips,튤립,,,full,none,none
+reviewer_02,uf313e1,woman_face,wheat_field,밀밭 여자,,여자,full,full,full
+reviewer_02,ud1b15c,turtle,hills,언덕 거북,,거북,full,full,full
+reviewer_03,ub88cb7,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_03,u691d6d,woman_face,wheat_field,밀밭,,,full,none,none
+reviewer_03,ua61acb,cheetah,street,거리,,치타,full,none,full
+reviewer_03,u37b6e8,jellyfish,desert,사막,,해파리,full,none,full
+reviewer_03,ua81d43,fox,forest_floor,낙엽,,,full,none,none
+reviewer_03,uffc91b,jellyfish,desert,사막,,,full,none,none
+reviewer_03,ua72f0a,fox,forest_floor,낙엽,,여우,full,none,full
+reviewer_03,ub7ce55,jellyfish,desert,사막,,,full,none,none
+reviewer_03,ud259e6,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_03,u39f112,cheetah,street,거리,,치타,full,none,full
+reviewer_03,uf8f0d8,bull,canyon,협곡,,,full,none,none
+reviewer_03,uf949c7,fox,tulips,튤립,,,full,none,none
+reviewer_03,u116a5e,otter,levee,제방,,수달,full,none,full
+reviewer_03,u759fac,woman_face,wheat_field,밀밭 여자,,여자,full,full,full
+reviewer_03,u75d136,woman_face,wheat_field,밀밭,,,full,none,none
+reviewer_03,ub191ff,lion,mountain_pass,산,,,full,none,none
+reviewer_03,u65caa7,fox,tulips,튤립,,,full,none,none
+reviewer_03,udfea05,iguana,meadow,꽃,,,full,none,none
+reviewer_03,udff478,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_03,u0801c1,lion,mountain_pass,산,,사자,full,none,full
+reviewer_03,u6a0c3a,fox,forest_floor,낙엽 여우,,여우,full,full,full
+reviewer_03,ue15053,jellyfish,desert,사막,,해파리,full,none,full
+reviewer_03,uc632b0,cheetah,street,거리,,,full,none,none
+reviewer_03,u1551c3,jellyfish,desert,사막,,,full,none,none
+reviewer_03,ua64414,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_03,ud68f26,owl,mosaic_floor,모자이크,,,full,none,none
+reviewer_03,u874716,lion,mountain_pass,산 사자,,사자,full,full,full
+reviewer_03,uea1319,owl,mosaic_floor,모자이크,,,full,none,none
+reviewer_03,ue21ad6,turtle,hills,언덕 거북,,거북,full,full,full
+reviewer_03,uafb113,panther,rainforest,숲,,흑표범,full,none,full
+reviewer_03,u33d206,cheetah,street,거리,,치타,full,none,full
+reviewer_03,u6da2d5,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_03,u29a014,bull,canyon,협곡,,황소,full,none,full
+reviewer_03,u1d50a7,fox,rocky,바위,,여우,full,none,full
+reviewer_03,u3eda84,bull,canyon,협곡,,황소,full,none,full
+reviewer_03,u4c4ef9,helmet,aquarium,수족관,,,full,none,none
+reviewer_03,u21207c,fox,forest_floor,낙엽,,,full,none,none
+reviewer_03,u67726d,owl,mosaic_floor,모자이크,,,full,none,none
+reviewer_03,ucbf7d3,fox,rocky,바위,,,full,none,none
+reviewer_03,ubb566c,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_03,ufebff9,woman_face,wheat_field,밀밭,,,full,none,none
+reviewer_03,u5dd366,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_03,u92f6a6,turtle,hills,언덕,,,full,none,none
+reviewer_03,udf3028,owl,mosaic_floor,모자이크 부엉이,,,full,full,none
+reviewer_03,uf8d30e,seal,plateau,사막,,,full,none,none
+reviewer_03,uad4751,fox,forest_floor,낙엽,,,full,none,none
+reviewer_03,u940c96,iguana,ski,스키,,,full,none,none
+reviewer_03,ub5ab86,cheetah,street,거리,,치타,full,none,full
+reviewer_03,ubeb2c6,owl,mosaic_floor,모자이크,,부엉이,full,none,full
+reviewer_03,u9e9d2e,bull,canyon,협곡,,황소,full,none,full
+reviewer_03,u5109dd,polar_bear,aquarium,수족관 북극곰,,북극곰,full,full,full
+reviewer_03,u8fbd77,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_03,ufb5931,fox,tulips,튤립 여우,,,full,full,none
+reviewer_03,u8da7fc,owl,mosaic_floor,모자이크 부엉이,,,full,full,none
+reviewer_03,ucba07d,jellyfish,desert,사막,,해파리,full,none,full
+reviewer_03,u7f6838,lion,mountain_pass,산,,사자,full,none,full
+reviewer_03,u5da7bc,otter,levee,제방,,,full,none,none
+reviewer_03,u68fe9b,woman_face,wheat_field,밀밭,,,full,none,none
+reviewer_03,u607452,woman_face,wheat_field,밀밭,,,full,none,none
+reviewer_03,uc095b8,turtle,hills,언덕,,거북,full,none,full
+reviewer_03,u623409,fox,forest_floor,낙엽,,여우,full,none,full
+reviewer_03,ue2835b,bat,frozen_pond,얼음,,박쥐,full,none,full
+reviewer_03,u72ed01,owl,mosaic_floor,모자이크,,,full,none,none
+reviewer_03,u17a724,fox,tulips,튤립,,,full,none,none
+reviewer_03,uf313e1,woman_face,wheat_field,밀밭,,여자,full,none,full
+reviewer_03,ud1b15c,turtle,hills,언덕,,거북,full,none,full

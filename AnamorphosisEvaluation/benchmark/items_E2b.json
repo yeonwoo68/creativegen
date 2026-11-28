@@ -1,0 +1,170 @@
+[
+ {
+  "pair": "dunes_jellyfish",
+  "target": "jellyfish",
+  "paper": "AnamorphosisEvaluation/experiments/E2b/images/dunes_jellyfish__paper-strong__s0__paper.png",
+  "ref_key": "dunes_jellyfish",
+  "seed": 0,
+  "source": "E2b",
+  "label_a": "desert dunes at sunset",
+  "label_b": "a jellyfish",
+  "id": "E2b_dunes_jellyfish_paper-strong_s0",
+  "kind": "lg",
+  "layout": "paper",
+  "method": "lg-strong",
+  "mirror": "AnamorphosisEvaluation/experiments/E2b/images/dunes_jellyfish__mirror-strong__s0__mirror.png",
+  "snaps": {
+   "60": "AnamorphosisEvaluation/experiments/E2b/images/dunes_jellyfish__paper-strong__s0__snap60.png",
+   "40": "AnamorphosisEvaluation/experiments/E2b/images/dunes_jellyfish__paper-strong__s0__snap40.png",
+   "20": "AnamorphosisEvaluation/experiments/E2b/images/dunes_jellyfish__paper-strong__s0__snap20.png",
+   "80": "AnamorphosisEvaluation/experiments/E2b/images/dunes_jellyfish__paper-strong__s0__snap80.png"
+  }
+ },
+ {
+  "pair": "dunes_jellyfish",
+  "target": "jellyfish",
+  "paper": "AnamorphosisEvaluation/experiments/E2b/images/dunes_jellyfish__paper-strong__s1__paper.png",
+  "ref_key": "dunes_jellyfish",
+  "seed": 1,
+  "source": "E2b",
+  "label_a": "desert dunes at sunset",
+  "label_b": "a jellyfish",
+  "id": "E2b_dunes_jellyfish_paper-strong_s1",
+  "kind": "lg",
+  "layout": "paper",
+  "method": "lg-strong",
+  "mirror": "AnamorphosisEvaluation/experiments/E2b/images/dunes_jellyfish__mirror-strong__s1__mirror.png",
+  "snaps": {
+   "20": "AnamorphosisEvaluation/experiments/E2b/images/dunes_jellyfish__paper-strong__s1__snap20.png",
+   "60": "AnamorphosisEvaluation/experiments/E2b/images/dunes_jellyfish__paper-strong__s1__snap60.png",
+   "80": "AnamorphosisEvaluation/experiments/E2b/images/dunes_jellyfish__paper-strong__s1__snap80.png",
+   "40": "AnamorphosisEvaluation/experiments/E2b/images/dunes_jellyfish__paper-strong__s1__snap40.png"
+  }
+ },
+ {
+  "pair": "leaves_fox",
+  "target": "fox",
+  "paper": "AnamorphosisEvaluation/experiments/E2b/images/leaves_fox__paper-strong__s0__paper.png",
+  "ref_key": "leaves_fox",
+  "seed": 0,
+  "source": "E2b",
+  "label_a": "autumn leaves on the forest floor",
+  "label_b": "a fox's head",
+  "id": "E2b_leaves_fox_paper-strong_s0",
+  "kind": "lg",
+  "layout": "paper",
+  "method": "lg-strong",
+  "mirror": "AnamorphosisEvaluation/experiments/E2b/images/leaves_fox__mirror-strong__s0__mirror.png",
+  "snaps": {
+   "80": "AnamorphosisEvaluation/experiments/E2b/images/leaves_fox__paper-strong__s0__snap80.png",
+   "20": "AnamorphosisEvaluation/experiments/E2b/images/leaves_fox__paper-strong__s0__snap20.png",
+   "60": "AnamorphosisEvaluation/experiments/E2b/images/leaves_fox__paper-strong__s0__snap60.png",
+   "40": "AnamorphosisEvaluation/experiments/E2b/images/leaves_fox__paper-strong__s0__snap40.png"
+  }
+ },
+ {
+  "pair": "leaves_fox",
+  "target": "fox",
+  "paper": "AnamorphosisEvaluation/experiments/E2b/images/leaves_fox__paper-strong__s1__paper.png",
+  "ref_key": "leaves_fox",
+  "seed": 1,
+  "source": "E2b",
+  "label_a": "autumn leaves on the forest floor",
+  "label_b": "a fox's head",
+  "id": "E2b_leaves_fox_paper-strong_s1",
+  "kind": "lg",
+  "layout": "paper",
+  "method": "lg-strong",
+  "mirror": "AnamorphosisEvaluation/experiments/E2b/images/leaves_fox__mirror-strong__s1__mirror.png",
+  "snaps": {
+   "60": "AnamorphosisEvaluation/experiments/E2b/images/leaves_fox__paper-strong__s1__snap60.png",
+   "80": "AnamorphosisEvaluation/experiments/E2b/images/leaves_fox__paper-strong__s1__snap80.png",
+   "40": "AnamorphosisEvaluation/experiments/E2b/images/leaves_fox__paper-strong__s1__snap40.png",
+   "20": "AnamorphosisEvaluation/experiments/E2b/images/leaves_fox__paper-strong__s1__snap20.png"
+  }
+ },
+ {
+  "pair": "mosaic_owl",
+  "target": "owl",
+  "paper": "AnamorphosisEvaluation/experiments/E2b/images/mosaic_owl__paper-strong__s0__paper.png",
+  "ref_key": "mosaic_owl",
+  "seed": 0,
+  "source": "E2b",
+  "label_a": "a round floor mosaic",
+  "label_b": "an owl's face",
+  "id": "E2b_mosaic_owl_paper-strong_s0",
+  "kind": "lg",
+  "layout": "paper",
+  "method": "lg-strong",
+  "mirror": "AnamorphosisEvaluation/experiments/E2b/images/mosaic_owl__mirror-strong__s0__mirror.png",
+  "snaps": {
+   "60": "AnamorphosisEvaluation/experiments/E2b/images/mosaic_owl__paper-strong__s0__snap60.png",
+   "80": "AnamorphosisEvaluation/experiments/E2b/images/mosaic_owl__paper-strong__s0__snap80.png",
+   "20": "AnamorphosisEvaluation/experiments/E2b/images/mosaic_owl__paper-strong__s0__snap20.png",
+   "40": "AnamorphosisEvaluation/experiments/E2b/images/mosaic_owl__paper-strong__s0__snap40.png"
+  }
+ },
+ {
+  "pair": "mosaic_owl",
+  "target": "owl",
+  "paper": "AnamorphosisEvaluation/experiments/E2b/images/mosaic_owl__paper-strong__s1__paper.png",
+  "ref_key": "mosaic_owl",
+  "seed": 1,
+  "source": "E2b",
+  "label_a": "a round floor mosaic",
+  "label_b": "an owl's face",
+  "id": "E2b_mosaic_owl_paper-strong_s1",
+  "kind": "lg",
+  "layout": "paper",
+  "method": "lg-strong",
+  "mirror": "AnamorphosisEvaluation/experiments/E2b/images/mosaic_owl__mirror-strong__s1__mirror.png",
+  "snaps": {
+   "60": "AnamorphosisEvaluation/experiments/E2b/images/mosaic_owl__paper-strong__s1__snap60.png",
+   "20": "AnamorphosisEvaluation/experiments/E2b/images/mosaic_owl__paper-strong__s1__snap20.png",
+   "40": "AnamorphosisEvaluation/experiments/E2b/images/mosaic_owl__paper-strong__s1__snap40.png",
+   "80": "AnamorphosisEvaluation/experiments/E2b/images/mosaic_owl__paper-strong__s1__snap80.png"
+  }
+ },
+ {
+  "pair": "wheat_woman",
+  "target": "woman_face",
+  "paper": "AnamorphosisEvaluation/experiments/E2b/images/wheat_woman__paper-strong__s0__paper.png",
+  "ref_key": "wheat_woman",
+  "seed": 0,
+  "source": "E2b",
+  "label_a": "a wheat field under a starry sky",
+  "label_b": "a woman's face",
+  "id": "E2b_wheat_woman_paper-strong_s0",
+  "kind": "lg",
+  "layout": "paper",
+  "method": "lg-strong",
+  "mirror": "AnamorphosisEvaluation/experiments/E2b/images/wheat_woman__mirror-strong__s0__mirror.png",
+  "snaps": {
+   "60": "AnamorphosisEvaluation/experiments/E2b/images/wheat_woman__paper-strong__s0__snap60.png",
+   "40": "AnamorphosisEvaluation/experiments/E2b/images/wheat_woman__paper-strong__s0__snap40.png",
+   "80": "AnamorphosisEvaluation/experiments/E2b/images/wheat_woman__paper-strong__s0__snap80.png",
+   "20": "AnamorphosisEvaluation/experiments/E2b/images/wheat_woman__paper-strong__s0__snap20.png"
+  }
+ },
+ {
+  "pair": "wheat_woman",
+  "target": "woman_face",
+  "paper": "AnamorphosisEvaluation/experiments/E2b/images/wheat_woman__paper-strong__s1__paper.png",
+  "ref_key": "wheat_woman",
+  "seed": 1,
+  "source": "E2b",
+  "label_a": "a wheat field under a starry sky",
+  "label_b": "a woman's face",
+  "id": "E2b_wheat_woman_paper-strong_s1",
+  "kind": "lg",
+  "layout": "paper",
+  "method": "lg-strong",
+  "mirror": "AnamorphosisEvaluation/experiments/E2b/images/wheat_woman__mirror-strong__s1__mirror.png",
+  "snaps": {
+   "60": "AnamorphosisEvaluation/experiments/E2b/images/wheat_woman__paper-strong__s1__snap60.png",
+   "20": "AnamorphosisEvaluation/experiments/E2b/images/wheat_woman__paper-strong__s1__snap20.png",
+   "80": "AnamorphosisEvaluation/experiments/E2b/images/wheat_woman__paper-strong__s1__snap80.png",
+   "40": "AnamorphosisEvaluation/experiments/E2b/images/wheat_woman__paper-strong__s1__snap40.png"
+  }
+ }
+]

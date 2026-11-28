@@ -1,0 +1,34 @@
+{
+  "status": "개발 결과 검토 중인 초안. 최종 decisions.json이 아니며 일반화 조건을 정하지 않는다.",
+  "conclusion": "E25–28의 실제 생성 연산과 문헌 기법을 구현·시험했지만, LookingGlass PDF19–21쪽 수준의 작품성·형태 은닉·반사 인식을 동시에 달성하지 못했다. 사물 디테일의 회복과 구도 변화는 관찰되지만 최종 성공으로 분류하지 않는다.",
+  "remaining": "종이 안의 큰 얼굴·몸·곡선과 넓은 흐림이 남거나, 이를 줄이면 반사 대상이 사라진다. 사람 평가와 실물 인쇄·촬영은 아직 수행하지 않았다.",
+  "observations": [
+    "E23: img2img가 만든 창문·지붕·종이 층은 projection 직후 다시 큰 B 형태와 섞인다. VAE 재인코딩 이전의 간섭을 실제 중간 이미지로 분리했다. 변화 energy는 사물 보존률이 아니다.",
+    "E25: 후보 이미지 state 전달은 포즈·배치·색을 실제로 바꾸지만 기하 cost의 최저값이 작품성·은닉·반사 인식의 최선값을 보장하지 않는다. 모든 개발 후보를 완성해 선택되지 않은 실패도 보존했다.",
+    "E26: A-only를 늘리면 종이 구조가 회복되면서 B가 약해진다. 독립 B-state와 A-first SDEdit는 일부 소재에서 반사를 유지하지만 종이의 얼굴·몸 노출을 해결하지 못했다.",
+    "E27/E28: 지역별 실제 prediction과 overlapping patch는 작은 사물을 추가한다. 단순 선명도 조절만은 아니지만, 제약을 약하게 하면 B가 사라지고 강하게 유지하면 큰 형태가 종이에 남는다.",
+    "E24: APG·CFG++·PAG·FreeU는 실제 SDXL prediction/이미지를 바꾸었다. 이 고정된 synchronization 설정의 소규모 시험에서 동시 성공은 확인하지 못했으며, 원 기법 전체의 효용을 기각하는 결과는 아니다.",
+    "E29: 늦은 분기는 계산이 저렴하지만 후보들이 매우 비슷하다. 전체 후보를 완성하고 독립 seed4개와 실제 비용을 비교했다. 픽셀 다양성을 작품성으로 해석하지 않는다."
+  ],
+  "limitations": [
+    "SDXL Base만 사용했다. LookingGlass의 SD3.5 Medium 갤러리는 시각 목표이며 동일 backbone의 통제 대조가 아니다. 실패 원인을 backbone 하나로 단정할 수 없다.",
+    "기하 cost와 border-contrast subject proxy는 semantic segmentation이 아니다. 작은 대상이나 흐린 B가 유리할 수 있어 최종 그림을 따로 확인해야 한다.",
+    "지역 mask는 기하 footprint의 soft 위치 분할이다. 의미 사물별 위치·크기·경계가 자동으로 정확해지는 것은 아니다.",
+    "CG detail 제약은 정규화·유한 반복 근사다. 실제 수렴 여부와 clamp/VAE 이후 오차를 별도로 기록하며 정확한 null-space나 pseudoinverse라고 부르지 않는다.",
+    "동일 정수 seed라도 해상도가 다르면 같은 물리적 noise field가 아니다. high-resolution 결과만으로 해상도의 인과 효과를 분리하지 못한다.",
+    "생산 CUDA scatter/resize 연산의 비결정성이 존재한다. deterministic 감사의 exact equality와 실제 반복 편차를 구별한다.",
+    "개발 seed2개와 held-out seed2개의 소규모 연구다. 자동 CLIP 순위·leakage·Q_relative는 사람의 인식·작품성·놀라움을 대신하지 않는다.",
+    "원래 held-out B 후보는 seed당2개로 개발 pool4개보다 작다. 준비 이미지와 후보 수의 비용을 함께 표시한다.",
+    "최초 E25 wrapper 재진입으로 초기 실행 로그 일부가 덮였다. 결과·manifest는 남아 별도 검증했지만 최초 프로세스 exit0을 복원했다고 주장하지 않는다."
+  ],
+  "deferred": {
+    "추가 개발 소재2쌍": "열대우림/흑표범·산호초/문어는 보류. 네 개발 소재에서 핵심 구도·상태·지역 기작을 검토하고 사전 held-out 두 소재에 비용을 배분했다.",
+    "E25 완전 요인 실험": "크기·자세·배경의 독립 factorial 분해는 미실시. seed당4구도 후보의 결합 변화이며 개별 인자의 인과 효과를 주장하지 않는다.",
+    "추가 CFG/전환/강도 sweep": "A-only60%, SDEdit .5/.85, 모든 F-band 조합 등은 미실시. 초기 결과의 형태 노출/반사 소실 문제를 작은 parameter 변화의 성공으로 포장하지 않았다.",
+    "E27 interleaved 재생성": "전용 interval별 P2 sweep은 미실시. 실제 지역 prediction과 매-step patch clean 제약 및 true-adjoint detail 제약을 우선 비교했다.",
+    "DemoFusion/FreeScale 전체": "공식 구현을 읽어 차이를 기록했지만 전체 pipeline은 재현하지 않았다. 본 shared-latent patch를 두 논문 구현과 동일하게 부르지 않는다.",
+    "E29 추가 분기": "8후보·footprint-only/correlated noise·신규 최선법 분기는 조건부 보류. 기본30/50/70%와 독립4개를 모두 완성했으며 후보 수를 늘린 우연을 방법 개선으로 세지 않는다.",
+    "실제 사람 평가": "익명 평가 패키지만 준비. 참여자 모집·응답·통계는 미실시이며 AI 이미지 검토와 구별한다.",
+    "실물 촬영": "출력 준비 파일과 계산 기하의 제안 치수만 제공. 실제 장비 치수·인쇄·카메라 오차를 확인할 수 없어 물리 성공은 미검증이다."
+  }
+}

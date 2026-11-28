@@ -1,0 +1,44 @@
+# 화이트리스트 방식: 기본은 모두 제외하고, 최신 AN 코드와 평가 코드만 올린다.
+# 실험 결과, 이미지, 보고서 PDF, 체크포인트는 로컬에만 보관한다.
+/*
+!/.gitignore
+!/requirements.txt
+!/README.md
+
+# --- AN_v10 (최신 아나모르포시스 파이프라인) ---
+!/AN_v10/
+/AN_v10/*
+!/AN_v10/src/
+!/AN_v10/configs/
+!/AN_v10/tests/
+!/AN_v10/*.sh
+!/AN_v10/README.md
+!/AN_v10/PLAN.md
+!/AN_v10/IMPLEMENTATION.md
+
+# --- AnamorphosisEvaluation (AN_v10이 설정·지표 코드를 가져옴) ---
+!/AnamorphosisEvaluation/
+/AnamorphosisEvaluation/*
+!/AnamorphosisEvaluation/README.md
+!/AnamorphosisEvaluation/src/
+!/AnamorphosisEvaluation/metrics/
+!/AnamorphosisEvaluation/configs/
+!/AnamorphosisEvaluation/tests/
+!/AnamorphosisEvaluation/benchmark/
+!/AnamorphosisEvaluation/human_eval/
+/AnamorphosisEvaluation/human_eval/*
+!/AnamorphosisEvaluation/human_eval/*.py
+
+# 허용한 폴더 안에서도 제외
+__pycache__/
+*.py[cod]
+*.pt
+*.ckpt
+*.safetensors
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.pdf
+*.zip
+.venv/

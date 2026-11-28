@@ -1,0 +1,20 @@
+{
+  "1536": true,
+  "2048": false,
+  "pairs": [
+    "lego_cheetah_p1",
+    "collage_lion_p1"
+  ],
+  "decision_utc": "2026-11-28T02:23:04Z",
+  "basis": "AI visual inspection of completed M3/M4 seed8, before any multiscale results. LEGO acquires windows/roofs/pots but loses cheetah; lion acquires trees/paper mountain layers and constraint retains partial lion face. This is meaningful A object recovery, NOT three-criterion success. Test whether additional scale can improve that recovery without further B loss. 2048 remains gated on actual M5 images.",
+  "comparators": [
+    "1024 v8",
+    "1536 bicubic only",
+    "1536 direct generation",
+    "1024 patch",
+    "1024 patch constraint"
+  ],
+  "expected_gpu_minutes": 5,
+  "decision_utc2048": "2026-11-28T04:44:35Z",
+  "basis2048": "Both actual M5 images and native footprint crops reviewed. LEGO still loses cheetah and retains blurred/warped building regions; lion retains the large face/U shape and banded blur rather than a meaningful object recovery. M5 gives no three-criterion or clear object-structure improvement supporting another upscale. M6 is intentionally not executed; 2048 code path remains untested. No claim that higher resolutions in general cannot work."
+}

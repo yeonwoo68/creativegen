@@ -1,0 +1,13 @@
+{
+  "date_utc": "2026-11-28",
+  "initial_gpu_hours": 6,
+  "hard_limit": false,
+  "development": {"pairs": ["lego_cheetah_p1", "collage_lion_p1"], "seeds": [8,9]},
+  "additional_development": ["e9_woodblock_owl_p1","diorama_blackpanther_p1","e9_collage_octopus_p1","e9_embroidery_hummingbird_p1"],
+  "heldout": {"pairs": ["heldout_ceramic_owl","heldout_harbor_dolphin"], "seeds": [12,13]},
+  "priority": ["E23","E25","E26","E27","E28","E24","E29","E30"],
+  "core_completion_requirement": "unit tests + real SDXL GPU sanity + actual complete trajectories + saved paper/reflection/crops",
+  "success_rule": "artistic quality, shape concealment and computed reflection recognition together; no automated score alone",
+  "conditional": {"E28_1536_multiscale": "visually useful 1024 patch first", "E28_2048_multiscale": "visually useful 1536 first", "E27_pseudoinverse": "new objects survive preceding regional/band experiments"},
+  "external_validation": {"human": "prepare package; cannot invent responses", "physical": "prepare print files; actual photos performed by user/team"}
+}

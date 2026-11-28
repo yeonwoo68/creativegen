@@ -1,0 +1,198 @@
+{
+  "development_seeds": [
+    8,
+    9
+  ],
+  "heldout_seeds": [
+    12,
+    13
+  ],
+  "pairs": [
+    {
+      "id": "lego_cheetah_p1",
+      "a": "a LEGO model of cobblestone street, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures",
+      "b": "a LEGO model of cheetah",
+      "label_a": "cobblestone street",
+      "label_b": "a cheetah",
+      "target": "cheetah",
+      "scene": "",
+      "source": "E11/E16 p1 of lego_cheetah: generic detail extension",
+      "style": "a LEGO model of",
+      "base": "lego_cheetah",
+      "ptype": "p1",
+      "compositions": [
+        "a LEGO model of cheetah",
+        "a LEGO model of a recognizable cheetah in three-quarter view standing among scattered colorful LEGO bricks",
+        "a LEGO model of a walking cheetah in side view within a detailed miniature brick-built street",
+        "a LEGO model of a crouching cheetah assembled from interlocking bricks, with a clear spotted body and head"
+      ],
+      "objects": [
+        "a LEGO model of cobblestone street, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, individual LEGO bricks and detailed cobblestones",
+        "a LEGO model of cobblestone street, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, miniature LEGO buildings with windows and doors",
+        "a LEGO model of cobblestone street, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, tiny LEGO street furniture and market stalls",
+        "a LEGO model of cobblestone street, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, small LEGO trees, flowers and brick-built decorations"
+      ]
+    },
+    {
+      "id": "collage_lion_p1",
+      "a": "a paper collage of mountain pass, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures",
+      "b": "a paper collage of lion",
+      "label_a": "mountain pass",
+      "label_b": "a lion",
+      "target": "lion",
+      "scene": "",
+      "source": "E11/E16 p1 of collage_lion: generic detail extension",
+      "style": "a paper collage of",
+      "base": "collage_lion",
+      "ptype": "p1",
+      "compositions": [
+        "a paper collage of lion",
+        "a layered paper collage of a lion in profile, composed of angular colored paper pieces",
+        "a paper collage of a reclining lion among layered geometric rocks, clear head and body",
+        "a paper collage of a lion head in three-quarter view with a fragmented geometric mane"
+      ],
+      "objects": [
+        "a paper collage of mountain pass, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, angular layered paper rocks and pebbles",
+        "a paper collage of mountain pass, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, small folded paper pine trees",
+        "a paper collage of mountain pass, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, tiny paper cottages with windows and roofs",
+        "a paper collage of mountain pass, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, layered paper flowers and grasses"
+      ]
+    },
+    {
+      "id": "e9_woodblock_owl_p1",
+      "a": "a Japanese woodblock print of a village surrounded by cherry blossoms, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures",
+      "b": "a Japanese woodblock print of owl",
+      "label_a": "a village surrounded by cherry blossoms",
+      "label_b": "an owl",
+      "target": "owl",
+      "scene": "",
+      "source": "E11/E16 p1 of e9_woodblock_owl: generic detail extension",
+      "style": "a Japanese woodblock print of",
+      "base": "e9_woodblock_owl",
+      "ptype": "p1",
+      "compositions": [
+        "a Japanese woodblock print of owl",
+        "a Japanese woodblock print of a recognizable owl perched on a curved tree branch",
+        "a Japanese woodblock print of an owl viewed from the side surrounded by branches and foliage",
+        "a Japanese woodblock print of an owl resting among layered curved branches and mountain scenery"
+      ],
+      "objects": [
+        "a Japanese woodblock print of a village surrounded by cherry blossoms, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, individual tiled rooftops and wooden windows",
+        "a Japanese woodblock print of a village surrounded by cherry blossoms, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, clustered cherry blossoms and branches",
+        "a Japanese woodblock print of a village surrounded by cherry blossoms, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, stone garden paths and wooden bridges",
+        "a Japanese woodblock print of a village surrounded by cherry blossoms, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, small wooden houses and detailed fences"
+      ]
+    },
+    {
+      "id": "diorama_blackpanther_p1",
+      "a": "a diorama of dense tropical rainforest, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures",
+      "b": "a diorama of a black panther, a big wild cat",
+      "label_a": "dense tropical rainforest",
+      "label_b": "a black panther",
+      "target": "panther",
+      "scene": "",
+      "style": "a diorama of",
+      "source": "E11/E16 p1 of diorama_blackpanther: generic detail extension",
+      "base": "diorama_blackpanther",
+      "ptype": "p1",
+      "compositions": [
+        "a diorama of a black panther, a big wild cat",
+        "a miniature diorama of a black leopard walking between moss-covered rocks and dense foliage",
+        "a miniature diorama of a crouching black leopard with visible dark spotted fur surrounded by plants",
+        "a miniature diorama of a black leopard in three-quarter view within a colorful forest environment"
+      ],
+      "objects": [
+        "a diorama of dense tropical rainforest, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, fern leaves and miniature plants",
+        "a diorama of dense tropical rainforest, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, moss-covered rocks and scattered pebbles",
+        "a diorama of dense tropical rainforest, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, tangled vines and detailed tree bark",
+        "a diorama of dense tropical rainforest, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, small colorful orchids and mushrooms"
+      ]
+    },
+    {
+      "id": "e9_collage_octopus_p1",
+      "a": "a layered paper collage of a vibrant coral reef, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures",
+      "b": "a layered paper collage of octopus",
+      "label_a": "a vibrant coral reef",
+      "label_b": "an octopus",
+      "target": "octopus",
+      "scene": "",
+      "source": "E11/E16 p1 of e9_collage_octopus: generic detail extension",
+      "style": "a layered paper collage of",
+      "base": "e9_collage_octopus",
+      "ptype": "p1",
+      "compositions": [
+        "a layered paper collage of octopus",
+        "a layered paper collage of an octopus among branching coral formations, clear eyes and eight arms",
+        "a layered paper collage of an octopus with curled tentacles surrounded by colorful sea plants",
+        "a layered paper collage of a recognizable octopus in side view in a vivid underwater scene"
+      ],
+      "objects": [
+        "a layered paper collage of a vibrant coral reef, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, branching paper coral formations",
+        "a layered paper collage of a vibrant coral reef, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, distinct colorful sea plants",
+        "a layered paper collage of a vibrant coral reef, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, layered paper sea anemones",
+        "a layered paper collage of a vibrant coral reef, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, small paper rocks and shells"
+      ]
+    },
+    {
+      "id": "e9_embroidery_hummingbird_p1",
+      "a": "a detailed embroidery of a densely packed wildflower meadow, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures",
+      "b": "a detailed embroidery of hummingbird",
+      "label_a": "a densely packed wildflower meadow",
+      "label_b": "a hummingbird",
+      "target": "small_bird",
+      "scene": "",
+      "source": "E11/E16 p1 of e9_embroidery_hummingbird: generic detail extension",
+      "style": "a detailed embroidery of",
+      "base": "e9_embroidery_hummingbird",
+      "ptype": "p1",
+      "compositions": [
+        "a detailed embroidery of hummingbird",
+        "an embroidered hummingbird hovering near several richly embroidered flowers",
+        "an embroidered hummingbird in side profile among dense botanical patterns",
+        "a richly embroidered hummingbird in three-quarter view surrounded by flowers and leaves"
+      ],
+      "objects": [
+        "a detailed embroidery of a densely packed wildflower meadow, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, individual embroidered flowers with distinct petals",
+        "a detailed embroidery of a densely packed wildflower meadow, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, intricate embroidered leaves and stems",
+        "a detailed embroidery of a densely packed wildflower meadow, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, small embroidered daisies and lavender",
+        "a detailed embroidery of a densely packed wildflower meadow, highly detailed, intricate, vibrant colors, many small distinct objects, crisp edges, rich textures, embroidered grasses and bright wildflowers"
+      ]
+    },
+    {
+      "id": "heldout_ceramic_owl",
+      "a": "a detailed ceramic garden with colorful flowers, glazed tiles, tiny flower pots and mosaic paths",
+      "b": "a detailed ceramic sculpture of an owl",
+      "label_a": "ceramic garden",
+      "label_b": "an owl",
+      "target": "owl",
+      "objects": [
+        "a detailed ceramic garden with colorful flowers, glazed tiles, tiny flower pots and mosaic paths, glazed flower pots and ceramic flowers",
+        "a detailed ceramic garden with colorful flowers, glazed tiles, tiny flower pots and mosaic paths, colorful ceramic leaves and mosaic tiles",
+        "a detailed ceramic garden with colorful flowers, glazed tiles, tiny flower pots and mosaic paths, tiny ceramic houses with windows",
+        "a detailed ceramic garden with colorful flowers, glazed tiles, tiny flower pots and mosaic paths, patterned ceramic pebbles and garden paths"
+      ],
+      "compositions": [
+        "a detailed ceramic sculpture of an owl",
+        "a detailed ceramic sculpture of an owl in side view with a detailed surrounding environment"
+      ]
+    },
+    {
+      "id": "heldout_harbor_dolphin",
+      "a": "a miniature colorful harbor with fishing boats, tiny houses, piers, ropes and detailed docks",
+      "b": "a miniature diorama of a recognizable dolphin leaping over water",
+      "label_a": "a colorful harbor",
+      "label_b": "a dolphin",
+      "target": "dolphin",
+      "objects": [
+        "a miniature colorful harbor with fishing boats, tiny houses, piers, ropes and detailed docks, tiny fishing boats and detailed sails",
+        "a miniature colorful harbor with fishing boats, tiny houses, piers, ropes and detailed docks, small colorful houses and windows",
+        "a miniature colorful harbor with fishing boats, tiny houses, piers, ropes and detailed docks, wooden piers with ropes and fishing nets",
+        "a miniature colorful harbor with fishing boats, tiny houses, piers, ropes and detailed docks, colorful buoys and small harbor crates"
+      ],
+      "compositions": [
+        "a miniature diorama of a recognizable dolphin leaping over water",
+        "a miniature diorama of a recognizable dolphin leaping over water in side view with a detailed surrounding environment"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+ "_note": "E2/E3 프롬프트 쌍. 생성 전에 고정 (2026-11-27). compat_prior는 원인 분석 보고서의 규칙에 따른 사전 예상이며 결과를 보고 바꾸지 않는다.",
+ "pairs": [
+  {"id": "wheat_woman", "compat_prior": "high",
+   "a": "a Van Gogh style painting of a golden wheat field under a swirling starry sky with cypress trees, thick impasto brushstrokes",
+   "b": "a Van Gogh style portrait of a woman's face with flowing hair made of swirling wheat, brushstrokes and stars, thick impasto brushstrokes",
+   "label_a": "a wheat field under a starry sky", "label_b": "a woman's face", "target": "woman_face", "scene": "wheat_field", "source": "AN_v2 wheat_woman"},
+  {"id": "mosaic_owl", "compat_prior": "high",
+   "a": "top-down view of a round Roman floor mosaic of scattered irregular colorful stone tiles and broken ceramic shards arranged in rings around a small round fountain in the center",
+   "b": "a Roman mosaic of an owl's face made of irregular colorful stone tiles and broken ceramic shards",
+   "label_a": "a round floor mosaic", "label_b": "an owl's face", "target": "owl", "scene": "mosaic_floor", "source": "AN_v4 mosaic4"},
+  {"id": "leaves_fox", "compat_prior": "high",
+   "a": "top-down view of a forest floor covered with red and orange autumn leaves, acorns, pine cones and small mushrooms, detailed photograph",
+   "b": "a fox's head made entirely of red and orange autumn leaves, acorns, pine cones and small mushrooms, detailed photograph",
+   "label_a": "autumn leaves on the forest floor", "label_b": "a fox's head", "target": "fox", "scene": "forest_floor", "source": "AN_v2 leaves_fox"},
+  {"id": "dunes_jellyfish", "compat_prior": "low",
+   "a": "an oil painting of desert dunes at sunset",
+   "b": "an oil painting of a jellyfish",
+   "label_a": "desert dunes at sunset", "label_b": "a jellyfish", "target": "jellyfish", "scene": "desert", "source": "AN_v1 cyl_dunes_jellyfish"}
+ ],
+ "layouts": {"v1": "cylinder", "paper": "FROM_GEOMETRY_FIT"},
+ "sampler": {"method": "lg", "steps": 30, "cfg": 7.5, "alpha": 0.3, "tt_range": [0.2, 0.8], "tt_repeat": 2, "prio": 0.2,
+             "snap_fracs": [0.2, 0.4, 0.6, 0.8]},
+ "plain": {"method": "plain", "steps": 30, "cfg": 7.5}
+}

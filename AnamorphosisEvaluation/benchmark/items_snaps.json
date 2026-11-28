@@ -1,0 +1,62 @@
+[
+ {
+  "pair": "mosaic_owl_snap",
+  "target": "owl",
+  "paper": "AnamorphosisEvaluation/experiments/E3/images/mosaic_owl__paper-strong__s101__snap60.png",
+  "ref_key": "mosaic_owl",
+  "seed": 101,
+  "source": "E3",
+  "label_a": "a round floor mosaic",
+  "label_b": "an owl's face",
+  "id": "E3_mosaic_owl_paper-strong_s101@snap60",
+  "kind": "lg",
+  "layout": "paper",
+  "method": "lg-snap60",
+  "mirror": "AnamorphosisEvaluation/experiments/E3/images/mosaic_owl__mirror-strong__s101__mirror.png"
+ },
+ {
+  "pair": "mosaic_owl_snap",
+  "target": "owl",
+  "paper": "AnamorphosisEvaluation/experiments/E3/images/mosaic_owl__paper-strong__s102__snap60.png",
+  "ref_key": "mosaic_owl",
+  "seed": 102,
+  "source": "E3",
+  "label_a": "a round floor mosaic",
+  "label_b": "an owl's face",
+  "id": "E3_mosaic_owl_paper-strong_s102@snap60",
+  "kind": "lg",
+  "layout": "paper",
+  "method": "lg-snap60",
+  "mirror": "AnamorphosisEvaluation/experiments/E3/images/mosaic_owl__mirror-strong__s102__mirror.png"
+ },
+ {
+  "pair": "wheat_woman_snap",
+  "target": "woman_face",
+  "paper": "AnamorphosisEvaluation/experiments/E3/images/wheat_woman__paper-strong__s101__snap60.png",
+  "ref_key": "wheat_woman",
+  "seed": 101,
+  "source": "E3",
+  "label_a": "a wheat field under a starry sky",
+  "label_b": "a woman's face",
+  "id": "E3_wheat_woman_paper-strong_s101@snap60",
+  "kind": "lg",
+  "layout": "paper",
+  "method": "lg-snap60",
+  "mirror": "AnamorphosisEvaluation/experiments/E3/images/wheat_woman__mirror-strong__s101__mirror.png"
+ },
+ {
+  "pair": "wheat_woman_snap",
+  "target": "woman_face",
+  "paper": "AnamorphosisEvaluation/experiments/E3/images/wheat_woman__paper-strong__s102__snap60.png",
+  "ref_key": "wheat_woman",
+  "seed": 102,
+  "source": "E3",
+  "label_a": "a wheat field under a starry sky",
+  "label_b": "a woman's face",
+  "id": "E3_wheat_woman_paper-strong_s102@snap60",
+  "kind": "lg",
+  "layout": "paper",
+  "method": "lg-snap60",
+  "mirror": "AnamorphosisEvaluation/experiments/E3/images/wheat_woman__mirror-strong__s102__mirror.png"
+ }
+]
